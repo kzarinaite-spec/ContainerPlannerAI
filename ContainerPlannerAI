@@ -1,0 +1,19 @@
+ContainerPlannerAI/
+│
+├── app.py
+├── requirements.txt
+├── README.md
+│
+├── planner/
+│   ├── __init__.py
+│   ├── excel_reader.py
+│   ├── models.py
+│   ├── planner.py
+│   ├── exporter.py
+│   └── utils.py
+│
+├── data/
+│
+├── input/
+│
+└── output/
